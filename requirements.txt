@@ -1,0 +1,6 @@
+onnxruntime
+tokenizers<1
+numpy
+soundfile
+pypdf
+python-docx

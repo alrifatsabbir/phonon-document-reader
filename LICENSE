@@ -1,0 +1,30 @@
+PHONON DOCUMENT READER NON-COMMERCIAL LICENSE
+Version 1.0
+
+Copyright (c) 2026 Phonon Document Reader project contributors
+
+1. Definitions
+
+"Software" means the original source code and documentation in this project that is not identified as third-party material.
+
+"Non-Commercial Purpose" means a purpose that is not primarily intended for or directed toward commercial advantage or monetary compensation.
+
+2. Permission
+
+Permission is granted, free of charge, to any person obtaining a copy of the Software, to use, reproduce, modify, and redistribute the Software and modified copies solely for Non-Commercial Purposes, provided that:
+
+a. this license and the copyright notice are included with redistributed copies;
+b. modified copies identify that changes were made; and
+c. no recipient is charged for the Software itself or for access to it.
+
+3. Commercial use
+
+Use of the Software for a commercial purpose is not permitted under this license. Commercial use requires separate prior written permission from the applicable copyright holder.
+
+4. Separate materials
+
+This license does not apply to model weights, tokenizers, configuration files, voice assets, or other third-party materials. Those materials remain subject to their own licenses, identified in the README.md file or alongside the materials. This license also does not change the licenses of third-party software dependencies.
+
+5. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.

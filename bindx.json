@@ -1,0 +1,82 @@
+{
+  "manifest_version": 1,
+  "id": "phonon-4.5m-en-9voices",
+  "display_name": "Phonon 4.5M (9 Voices)",
+  "modality": "TEXT_TO_SPEECH",
+  "modalities": [
+    "TEXT_TO_SPEECH"
+  ],
+  "tier": "NANO",
+  "engine": "PHONON_ONNX",
+  "sample_rate": 24000,
+  "eos_threshold": 4.0,
+  "entry_points": {
+    "flow_lm": "flow_lm.onnx",
+    "mimi_decoder": "mimi_decoder.onnx",
+    "tokenizer": "tokenizer.json"
+  },
+  "ram_required_mb": 50,
+  "hardware_acceleration": {
+    "preferred": "CPU",
+    "supported": [
+      "CPU",
+      "NNAPI"
+    ]
+  },
+  "embedded_voices": [
+    {
+      "id": "4SZHfMpw-p46Ywgs.ba7a5a45@300",
+      "name": "Harper (Female US)",
+      "index": 0,
+      "default": false
+    },
+    {
+      "id": "4rdlkbxRv4m3UQTW.ba7a5a45@300",
+      "name": "Tilly (Female UK)",
+      "index": 1,
+      "default": true
+    },
+    {
+      "id": "6MFfc37kq0sBjBjy.ba7a5a45@300",
+      "name": "Sterling (Male US)",
+      "index": 2,
+      "default": false
+    },
+    {
+      "id": "Bla6SbVMczYnOhfK.ba7a5a45@300",
+      "name": "Marlowe (Female US)",
+      "index": 3,
+      "default": false
+    },
+    {
+      "id": "CF0NgaMwHMMrHZn0.ba7a5a45@300",
+      "name": "Reuben (Male UK)",
+      "index": 4,
+      "default": false
+    },
+    {
+      "id": "D6COLz20Hw7uh3UK.ba7a5a45@300",
+      "name": "Brooklyn (Female US)",
+      "index": 5,
+      "default": false
+    },
+    {
+      "id": "GgfEkEJtxZR7gnpy.ba7a5a45@300",
+      "name": "Freya (Female UK)",
+      "index": 6,
+      "default": false
+    },
+    {
+      "id": "_6Aslh2DxfmnRLmP.ba7a5a45@300",
+      "name": "Russell (Male US)",
+      "index": 7,
+      "default": false
+    },
+    {
+      "id": "dME3IWyZBvmh1n1q.ba7a5a45@300",
+      "name": "Toby (Male UK)",
+      "index": 8,
+      "default": false
+    }
+  ]
+}
